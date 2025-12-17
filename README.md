@@ -41,7 +41,7 @@ This starter template provides a solid foundation for building modern React appl
 
 ### Prerequisites
 
-- Node.js (version 18 or higher)
+- Node.js (version 19 or higher)
 - npm or yarn package manager
 
 ### Installation
@@ -83,7 +83,6 @@ react-tailwindv4-heroui-starter/
 │   ├── assets/
 │   │   └── react.svg
 │   ├── components/          # Reusable UI components
-│   ├── pages/              # Application pages
 │   ├── App.jsx             # Main App component
 │   ├── App.css             # App-specific styles
 │   ├── index.css           # Global styles and Tailwind imports

@@ -157,6 +157,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Made with ❤️ using React, Tailwind CSS, and Hero UI**
 
-[⭐ Star this repo](https://github.com/yourusername/react-tailwindv4-heroui-starter/stargazers) if you found it helpful!
+[⭐ Star this repo](https://github.com/ezoltech/react-tailwindv4-heroui-starter/stargazers) if you found it helpful!
 
 </div>
